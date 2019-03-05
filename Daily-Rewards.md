@@ -1,3 +1,7 @@
+Daily rewards are set in the following config, make sure each day is set if 8 and 10 is set but not 9 it will only count 8 days.
+
+Default configuration for daily.yml:
+
     Rewards:
        1:
          Title: "&2Reward 1"
